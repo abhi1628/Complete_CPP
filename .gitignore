@@ -1,0 +1,17 @@
+# Build output
+build/
+*.exe
+*.out
+*.o
+*.obj
+a.out
+
+# Files created by the file-handling programs
+sample_*
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
