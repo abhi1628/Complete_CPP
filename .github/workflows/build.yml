@@ -1,0 +1,13 @@
+name: build
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile every program
+        run: make -j"$(nproc)" CXXFLAGS="-std=c++17 -Wall -Wextra -pedantic -Werror"
